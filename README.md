@@ -31,4 +31,4 @@
   <a href="https://github.com/memoryDemo?tab=repositories">趁猫睡着，去翻翻我的仓库 →</a>
 </p>
 
-<p align="center"><sub>硅砚耕云，码间生墨</sub></p>
+<p align="center"><sub>代码慢慢写，太阳要趁暖晒。</sub></p>
